@@ -7,9 +7,10 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock:ro
 #     - /run/user/1000/podman/podman.sock:/run/user/1000/podman/podman.sock:ro
     environment:
-      - "GLANCES_OPT=-w"
+      - GLANCES_OPT=-w
+      - TZ=Europe/Madrid
     ports:
       - "61208:61208"
-      - "61209:61209"      
+      - "61209:61209"
     pid: host
     restart: unless-stopped
