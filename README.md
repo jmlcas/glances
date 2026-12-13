@@ -6,5 +6,5 @@ Ver en "http://localhost:61208"
 
 [![Ver vídeo](https://media.labarta.eu/view?m=fEEEmC4v8/arcane.png)](https://media.labarta.eu/view?m=fEEEmC4v8)
 
-[![Ver vídeo en MediaCMS](docs/arcane.jpg)](https://tu-instancia-mediacms.com)
+[![Ver vídeo en MediaCMS](docs/arcane.png)](https://tu-instancia-mediacms.com)
 
